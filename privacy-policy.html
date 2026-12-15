@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy | Tomorrow Homes</title>
+<meta name="description" content="Privacy Policy for Tomorrow Homes Group Pty Ltd (ABN 35 637 682 618), setting out how we handle personal information in accordance with the Australian Privacy Principles." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://www.tomorrowhomes.com.au/privacy-policy" />
+<link rel="icon" type="image/png" href="t-mark-black.png" />
+<link rel="apple-touch-icon" href="t-mark-black.png" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Tomorrow Homes" />
+<meta property="og:title" content="Privacy Policy | Tomorrow Homes" />
+<meta property="og:description" content="Privacy Policy for Tomorrow Homes Group Pty Ltd (ABN 35 637 682 618)." />
+<meta property="og:url" content="https://www.tomorrowhomes.com.au/privacy-policy" />
+<meta property="og:image" content="https://www.tomorrowhomes.com.au/brand-intro-cover.jpg" />
+<meta property="og:locale" content="en_AU" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&family=Space+Mono:wght@400&display=swap" rel="stylesheet" />
+
+<style>
+  :root {
+    --paper: #F5F3F0;
+    --ink: #101820;
+    --grey: #737373;
+    --sage: #7D7F79;
+    --steel: #5E7A8D;
+    --line: rgba(16, 24, 32, 0.14);
+    --nav-h: 95px;
+    --serif: "Cormorant Garamond", Georgia, serif;
+    --sans: "Jost", system-ui, sans-serif;
+    --mono: "Space Mono", monospace;
+    --pad: clamp(24px, 6vw, 120px);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: var(--nav-h);
+  }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-weight: 300;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+
+  img { display: block; max-width: 100%; }
+  a { color: inherit; text-decoration: none; }
+
+  .wrap {
+    max-width: 1340px;
+    margin: 0 auto;
+    padding-left: var(--pad);
+    padding-right: var(--pad);
+  }
+
+  .eyebrow {
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--sage);
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--sans);
+    font-size: 11.5px;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 13px 22px;
+    border-radius: 1px;
+    border: 1px solid var(--ink);
+    transition: background .4s ease, color .4s ease, border-color .4s ease;
+    cursor: pointer;
+    background: transparent;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .btn--solid { background: var(--ink); color: var(--paper); }
+  .btn--solid:hover { background: var(--steel); border-color: var(--steel); }
+
+  .arrow-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink);
+    padding-bottom: 4px;
+    border-bottom: 1px solid var(--line);
+    transition: color .35s ease, border-color .35s ease, gap .35s ease;
+  }
+  .arrow-link .arr { transition: transform .35s ease; }
+  .arrow-link:hover { color: var(--steel); border-color: var(--steel); gap: 14px; }
+
+  /* ============ NAV ============ */
+  .nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    height: var(--nav-h);
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 var(--pad);
+    transition: background .45s ease, box-shadow .45s ease;
+  }
+  .nav.theme-light {
+    background: rgb(245,243,240);
+    backdrop-filter: saturate(1.1) blur(14px);
+    -webkit-backdrop-filter: saturate(1.1) blur(14px);
+    box-shadow: 0 1px 0 var(--line);
+  }
+  .nav__logo { position: relative; display: block; width: 196px; aspect-ratio: 1602 / 302; }
+  .nav__logo img { position: absolute; top: 0; left: 0; width: 100%; height: auto; }
+  .nav__logo .logo-w { opacity: 0; }
+  .nav__logo .logo-b { opacity: 1; }
+  .nav__right { display: flex; align-items: center; gap: clamp(25px, 3.25vw, 55px); }
+  .nav__links { display: flex; align-items: center; gap: clamp(25px, 3.25vw, 50px); }
+  .nav__links a {
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: rgba(16,24,32,0.82);
+    position: relative;
+    padding: 4px 0;
+    white-space: nowrap;
+    transition: color .35s ease;
+  }
+  .nav__links a::after {
+    content: "";
+    position: absolute;
+    left: 0; bottom: 0;
+    width: 0; height: 1px;
+    background: var(--steel);
+    transition: width .4s ease;
+  }
+  .nav__links a:hover { color: var(--steel); }
+  .nav__links a:hover::after { width: 100%; }
+  .nav__cta {
+    font-size: 14.5px;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--paper);
+    background: var(--ink);
+    padding: 14px 25px;
+    border-radius: 1px;
+    white-space: nowrap;
+    transition: background .4s ease, color .4s ease;
+  }
+  .nav__cta:hover { background: var(--steel); color: var(--paper); }
+
+  .nav__burger {
+    display: none;
+    position: relative;
+    flex: none;
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    color: var(--ink);
+  }
+  .nav__burger span {
+    position: absolute;
+    left: 5px;
+    right: 5px;
+    height: 1.5px;
+    background: currentColor;
+    transition: transform .32s ease, opacity .32s ease, top .32s ease;
+  }
+  .nav__burger span:nth-child(1) { top: 12px; }
+  .nav__burger span:nth-child(2) { top: 20px; }
+  .nav__burger.is-open span:nth-child(1) { top: 16px; transform: rotate(45deg); }
+  .nav__burger.is-open span:nth-child(2) { top: 16px; transform: rotate(-45deg); }
+
+  .mnav {
+    position: fixed;
+    top: var(--nav-h);
+    left: 0; right: 0; bottom: 0;
+    z-index: 90;
+    background: var(--ink);
+    color: var(--paper);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: clamp(20px, 5vw, 48px) var(--pad) clamp(36px, 7vw, 60px);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-10px);
+    transition: opacity .35s ease, transform .35s ease, visibility .35s ease;
+  }
+  .mnav.is-open { opacity: 1; visibility: visible; pointer-events: auto; transform: none; }
+  .mnav__links { display: flex; flex-direction: column; }
+  .mnav__links a {
+    font-family: var(--serif);
+    font-size: clamp(28px, 9vw, 42px);
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    color: var(--paper);
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(245,243,240,0.16);
+  }
+  .mnav__cta {
+    align-self: stretch;
+    justify-content: center;
+    margin-top: clamp(28px, 6vw, 48px);
+    padding: 17px 22px;
+    background: var(--paper);
+    color: var(--ink);
+    border-color: var(--paper);
+  }
+  .mnav__cta:hover { background: var(--steel); color: var(--paper); border-color: var(--steel); }
+
+  /* ============ POLICY ARTICLE ============ */
+  .policy {
+    padding: calc(var(--nav-h) + clamp(48px, 6vw, 88px)) 0 clamp(72px, 9vw, 120px);
+  }
+  .policy__inner {
+    max-width: 780px;
+  }
+  .policy__back {
+    margin-bottom: clamp(28px, 4vw, 44px);
+  }
+  .policy__title {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(40px, 5vw, 64px);
+    line-height: 1.04;
+    letter-spacing: -0.015em;
+    margin-top: 14px;
+    margin-bottom: clamp(24px, 3vw, 36px);
+  }
+  .policy__meta {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px 28px;
+    padding: 22px 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    margin-bottom: clamp(32px, 4.5vw, 48px);
+    font-size: 14px;
+  }
+  .policy__meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .policy__meta-label {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--sage);
+  }
+  .policy__meta-value {
+    color: var(--ink);
+    font-weight: 400;
+  }
+  .policy__meta-value a {
+    color: var(--steel);
+    border-bottom: 1px solid rgba(94, 122, 141, 0.35);
+    transition: border-color .3s ease, color .3s ease;
+  }
+  .policy__meta-value a:hover {
+    color: var(--ink);
+    border-color: var(--ink);
+  }
+
+  .policy__section {
+    margin-bottom: clamp(28px, 3.5vw, 38px);
+  }
+  .policy__section:last-child {
+    margin-bottom: 0;
+  }
+  .policy__section h2 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(24px, 2.4vw, 30px);
+    line-height: 1.18;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    margin-bottom: 12px;
+  }
+  .policy__section p {
+    font-size: 16px;
+    color: rgba(16, 24, 32, 0.88);
+    margin-bottom: 12px;
+  }
+  .policy__section p:last-child {
+    margin-bottom: 0;
+  }
+  .policy__section ul {
+    margin: 10px 0 14px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 16px;
+    color: rgba(16, 24, 32, 0.88);
+  }
+  .policy__section li strong,
+  .policy__section p strong {
+    font-weight: 500;
+    color: var(--ink);
+  }
+  .policy__section a {
+    color: var(--steel);
+    border-bottom: 1px solid rgba(94, 122, 141, 0.35);
+    transition: color .3s ease, border-color .3s ease;
+  }
+  .policy__section a:hover {
+    color: var(--ink);
+    border-color: var(--ink);
+  }
+
+  /* ---- Footer ---- */
+  .footer {
+    background: var(--ink);
+    color: var(--paper);
+    padding: clamp(72px, 9vw, 130px) 0 44px;
+  }
+  .footer__top {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: clamp(40px, 6vw, 90px);
+    align-items: start;
+    padding-bottom: clamp(56px, 7vw, 90px);
+    border-bottom: 1px solid rgba(245,243,240,0.14);
+  }
+  .footer__logo img { height: 34px; width: auto; margin-bottom: 30px; }
+  .footer__tag { font-family: var(--serif); font-style: italic; font-size: clamp(20px, 2vw, 28px); color: rgba(245,243,240,0.8); max-width: 22ch; line-height: 1.2; }
+  .footer__contact { display: flex; flex-direction: column; gap: 8px; }
+  .footer__contact .lbl { font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: rgba(245,243,240,0.45); margin-bottom: 12px; }
+  .footer__contact a, .footer__contact span { font-family: var(--sans); font-weight: 300; font-size: 15px; color: rgba(245,243,240,0.86); transition: color .35s ease; }
+  .footer__contact a:hover { color: var(--steel); }
+  .footer__rating { display: flex; align-items: center; gap: 12px; margin-top: 26px; }
+  .footer__rating .stars { color: var(--steel); letter-spacing: 2px; font-size: 13px; }
+  .footer__rating .rtxt { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(245,243,240,0.7); }
+  .footer__rating-note { display: block; margin-top: 8px; font-size: 10.5px; letter-spacing: 0.1em; color: rgba(245,243,240,0.4); }
+  .footer__social { display: flex; gap: 14px; margin-top: 28px; }
+  .footer__social a {
+    width: 40px; height: 40px;
+    border: 1px solid rgba(245,243,240,0.22);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    transition: background .35s ease, border-color .35s ease;
+  }
+  .footer__social a:hover { background: rgba(245,243,240,0.07); border-color: rgba(245,243,240,0.5); }
+  .footer__social svg { fill: rgba(245,243,240,0.8); }
+  .footer__legal {
+    display: flex; flex-wrap: wrap; gap: 8px 26px;
+    padding-top: 36px;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    color: rgba(245,243,240,0.5);
+  }
+  .footer__legal a { transition: color .35s ease; }
+  .footer__legal a:hover { color: rgba(245,243,240,0.85); }
+  .footer__legal .copy { margin-left: auto; }
+
+  @media (max-width: 1000px) {
+    .footer__top { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 720px) {
+    .nav__logo { width: 150px; }
+    .nav__links, .nav__cta { display: none; }
+    .nav__burger { display: flex; }
+    .footer__legal .copy { margin-left: 0; width: 100%; }
+  }
+  @media (max-width: 480px) {
+    :root { --nav-h: 78px; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav theme-light" id="nav">
+    <a class="nav__logo" href="/" aria-label="Tomorrow Homes home">
+      <img class="logo-w" src="logo-white.png" alt="" aria-hidden="true" />
+      <img class="logo-b" src="logo-black.png" alt="Tomorrow Homes" />
+    </a>
+    <div class="nav__right">
+      <nav class="nav__links">
+        <a href="/#about">About</a>
+        <a href="/#the-build">The Build</a>
+        <a href="/#the-studio">The Studio</a>
+        <a href="/#developments">Developments</a>
+      </nav>
+      <a class="nav__cta" href="https://buildertrend.net/" target="_blank" rel="noopener">CLIENT PORTAL</a>
+      <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mnav" id="mobileNav" aria-hidden="true">
+    <nav class="mnav__links">
+      <a href="/#about">About</a>
+      <a href="/#the-build">The Build</a>
+      <a href="/#the-studio">The Studio</a>
+      <a href="/#developments">Developments</a>
+    </nav>
+    <a class="mnav__cta btn btn--solid" href="https://buildertrend.net/" target="_blank" rel="noopener">Client Portal</a>
+  </div>
+
+  <!-- ============ PRIVACY POLICY ============ -->
+  <main class="policy">
+    <div class="wrap">
+      <article class="policy__inner">
+        <div class="policy__back">
+          <a class="arrow-link" href="/"><span class="arr" aria-hidden="true">&#8592;</span> Back to Tomorrow Homes</a>
+        </div>
+
+        <span class="eyebrow">Legal</span>
+        <h1 class="policy__title">Privacy Policy</h1>
+
+        <div class="policy__meta">
+          <div class="policy__meta-item">
+            <span class="policy__meta-label">Entity</span>
+            <span class="policy__meta-value">Tomorrow Homes Group Pty Ltd</span>
+          </div>
+          <div class="policy__meta-item">
+            <span class="policy__meta-label">ABN / ACN</span>
+            <span class="policy__meta-value">35 637 682 618 / 637 682 618</span>
+          </div>
+          <div class="policy__meta-item">
+            <span class="policy__meta-label">Effective Date</span>
+            <span class="policy__meta-value">15 December 2026</span>
+          </div>
+          <div class="policy__meta-item">
+            <span class="policy__meta-label">Address</span>
+            <span class="policy__meta-value">Level 1, 466 Malvern Road, Prahran VIC 3181</span>
+          </div>
+          <div class="policy__meta-item">
+            <span class="policy__meta-label">Privacy Contact</span>
+            <span class="policy__meta-value"><a href="mailto:info@tomorrowhomes.com.au">info@tomorrowhomes.com.au</a></span>
+          </div>
+        </div>
+
+        <section class="policy__section">
+          <h2>1. About Us</h2>
+          <p>Tomorrow Homes Group Pty Ltd ("<strong>Tomorrow Homes</strong>", "<strong>we</strong>", "<strong>us</strong>") respects your privacy and complies with the <em>Privacy Act 1988</em> (Cth) and the <strong>Australian Privacy Principles (APPs)</strong>, including the Automated Decision-Making rules effective <strong>10 December 2026</strong> (<strong>APPs 1.7–1.9</strong>). This policy applies solely to Tomorrow Homes and visitors to <code>tomorrowhomes.com.au</code>.</p>
+        </section>
+
+        <section class="policy__section">
+          <h2>2. Information We Collect</h2>
+          <p>Although our website does not use public contact forms, we collect and hold personal information through building contracts, project work, and business enquiries, including:</p>
+          <ul>
+            <li><strong>Contact &amp; Identity Details:</strong> Name, address, email, phone number, and role/business details;</li>
+            <li><strong>Contract &amp; Property Details:</strong> Land/lot details, building contract information, design selections, variations, and warranty records;</li>
+            <li><strong>Payment &amp; Billing Details:</strong> Bank/payment details, ABN/GST details, invoices, and statements;</li>
+            <li><strong>Correspondence:</strong> Emails, phone notes, and project communications; and</li>
+            <li><strong>Basic Website Logs:</strong> Standard technical logs (such as IP address, browser type, and pages visited) generated automatically when you visit our website.</li>
+          </ul>
+        </section>
+
+        <section class="policy__section">
+          <h2>3. How We Use &amp; Share Information</h2>
+          <p>We collect, use, and disclose personal information only to:</p>
+          <ul>
+            <li>Prepare, administer, and deliver residential building contracts and projects;</li>
+            <li>Communicate with purchasers, landowners, sales agents, financiers, and project stakeholders;</li>
+            <li>Process supplier invoices, commissions, and payments; and</li>
+            <li>Meet legal, tax, insurance, and building regulatory obligations.</li>
+          </ul>
+          <p>We do <strong>not</strong> sell personal information. We may share it on a need-to-know basis with trades, consultants, certifiers, sales agents, financiers, solicitors, professional advisers, regulators, and commercial IT/cloud providers engaged to operate our business.</p>
+        </section>
+
+        <section class="policy__section">
+          <h2>4. Software &amp; Automated Tools (APPs 1.7–1.9)</h2>
+          <p>Tomorrow Homes does <strong>not</strong> use computer programs or AI to make <strong>solely automated decisions</strong> (without human involvement) that significantly affect your legal rights or interests.</p>
+          <p>We use standard commercial software and AI-assisted business tools that process contact, contract, project, and billing information to help our team organise correspondence, extract billing details, and prepare internal administrative summaries. All material decisions relating to contracts, approvals, payments, and project delivery are reviewed and made by our staff.</p>
+        </section>
+
+        <section class="policy__section">
+          <h2>5. Overseas Storage &amp; Security</h2>
+          <p>We store and process records using commercial cloud service providers whose servers may be located in Australia or overseas (including the United States). We take reasonable technical and organisational steps to protect personal information from misuse, loss, or unauthorised access, and comply with the <strong>Notifiable Data Breaches (NDB)</strong> scheme if a serious breach occurs.</p>
+        </section>
+
+        <section class="policy__section">
+          <h2>6. Access, Correction &amp; Complaints</h2>
+          <p>To request access to or correction of your personal information, or to make a privacy complaint, please email <a href="mailto:info@tomorrowhomes.com.au">info@tomorrowhomes.com.au</a> or write to our registered address at Level 1, 466 Malvern Road, Prahran VIC 3181. We will respond within <strong>30 days</strong>.</p>
+          <p>If you are not satisfied with our response, you may contact the <strong>Office of the Australian Information Commissioner (OAIC)</strong> at <a href="https://www.oaic.gov.au" target="_blank" rel="noopener">www.oaic.gov.au</a> or on <strong>1300 363 992</strong>.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" data-theme="dark">
+    <div class="wrap">
+      <div class="footer__top">
+        <div>
+          <a class="footer__logo" href="/" aria-label="Tomorrow Homes home"><img src="logo-white.png" alt="Tomorrow Homes" /></a>
+          <p class="footer__tag">Build for today,<br>and every tomorrow after.</p>
+        </div>
+        <div class="footer__contact">
+          <span class="lbl">Get in touch</span>
+          <span>Level 1, 466 Malvern Road, Prahran VIC 3181</span>
+          <a href="tel:+61398270998">T&nbsp; 03 9827 0998</a>
+          <a href="mailto:info@tomorrowhomes.com.au">info@tomorrowhomes.com.au</a>
+          <div class="footer__rating">
+            <span class="stars">★★★★★</span>
+            <span class="rtxt">Rated 4.7 on Google</span>
+          </div>
+          <span class="footer__rating-note">As of 15 June 2026</span>
+          <div class="footer__social">
+            <a href="https://au.linkedin.com/company/tomorrow-homes" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.25 8h4.5V23H.25V8zm7.5 0h4.31v2.05h.06c.6-1.14 2.07-2.34 4.26-2.34 4.56 0 5.4 3 5.4 6.9V23h-4.5v-6.5c0-1.55-.03-3.54-2.16-3.54-2.16 0-2.49 1.69-2.49 3.43V23h-4.5V8z"/></svg></a>
+            <a href="https://www.facebook.com/tomorrowhomesgroup" target="_blank" rel="noopener" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07c0 6.02 4.39 11.01 10.13 11.93v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.69.24 2.69.24v2.97h-1.52c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.08 24 18.09 24 12.07z"/></svg></a>
+            <a href="https://www.instagram.com/tomorrowhomes/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 01-1.38-.9 3.7 3.7 0 01-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zm0 3.68A6.16 6.16 0 1018.16 12 6.16 6.16 0 0012 5.84zm0 10.16A4 4 0 1116 12a4 4 0 01-4 4zm6.4-10.4a1.44 1.44 0 11-1.44-1.44 1.44 1.44 0 011.44 1.44z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <a href="#">Terms &amp; Conditions</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+        <span class="copy">© Copyright 2026 Tomorrow Homes Pty Ltd. All Rights Reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav menu
+    (function () {
+      const burger = document.getElementById('navBurger');
+      const menu = document.getElementById('mobileNav');
+      if (!burger || !menu) return;
+
+      function setOpen(open) {
+        burger.classList.toggle('is-open', open);
+        burger.setAttribute('aria-expanded', String(open));
+        burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        menu.classList.toggle('is-open', open);
+        menu.setAttribute('aria-hidden', String(!open));
+        document.body.style.overflow = open ? 'hidden' : '';
+      }
+
+      burger.addEventListener('click', () => setOpen(!menu.classList.contains('is-open')));
+      menu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setOpen(false)));
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.classList.contains('is-open')) setOpen(false);
+      });
+      window.addEventListener('resize', () => {
+        if (window.innerWidth > 720 && menu.classList.contains('is-open')) setOpen(false);
+      });
+    })();
+  </script>
+</body>
+</html>

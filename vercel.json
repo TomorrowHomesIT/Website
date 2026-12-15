@@ -18,7 +18,6 @@
     { "source": "/woolstores", "destination": "/#developments", "permanent": true },
 
     { "source": "/testimonials", "destination": "/", "permanent": true },
-    { "source": "/privacy-policy", "destination": "/", "permanent": true },
     { "source": "/terms-and-conditions", "destination": "/", "permanent": true },
     { "source": "/thank-you", "destination": "/", "permanent": true },
 
